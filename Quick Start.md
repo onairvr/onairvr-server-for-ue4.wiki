@@ -22,7 +22,7 @@
 
 
 
-4. Launch onAirVR App on your Oculus mobile device.
+4. Launch onAirVR App on your mobile VR device.
 5. Enter the IP address of your desktop and click Play button.
 
 
