@@ -8,7 +8,7 @@
 
 
 
-2. (Optional) Give the highest plugin priority to onAirVR Server if you also enable other VR HMD plugins in your project.
+2. (Optional) Give the highest plugin priority to onAirVR Server if you use other VR HMD plugins in your project.
 
 
 
