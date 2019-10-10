@@ -87,7 +87,7 @@ And there is one more model which is specifically designed for external motion t
 
 <br><br>
 ## <a name="input">Input</a>
-onAirVR Server for UE4 binds most input keys of input devices of onAirVR client to common UE4 input keys (For the case that there is no appropriate UE4 input key to bind, there are also a few onAirVR specific input keys). So you can get onAirVR input values through all the common input handling ways of UE4.
+onAirVR Server for UE4 trys to bind most input keys of input devices of onAirVR client to common UE4 input keys (For the case that there is no appropriate UE4 input key to bind, there are also a few onAirVR specific input keys). So you can get onAirVR input values through all the common input handling ways of UE4.
 
 
 

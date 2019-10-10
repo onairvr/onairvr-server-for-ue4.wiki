@@ -81,6 +81,8 @@ bool IsInputDeviceAvailable(int32 PlayerControllerID, FAirVRInputDevice Device)
   * Touchpad
   * Gamepad
   * TrackedController
+  * LeftController
+  * RightController
 
 <a name="uairvrserverfunctionlibrary-gettrackeddeviceorientationandposition"></a>
 ```c++
