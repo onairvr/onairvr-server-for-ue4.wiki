@@ -4,7 +4,7 @@
 
 
 
-![Figure 1.](/onairvr/onairvr-server-for-ue4/wiki/images/fig1.png)
+![Figure 1.](https://github.com/onairvr/onairvr-server-for-ue4/wiki/images/fig1.png)
 
 
 
@@ -12,24 +12,23 @@
 
 
 
-![Figure 1-1.](/onairvr/onairvr-server-for-ue4/wiki/images/fig1-1.png)
+![Figure 1-1.](https://github.com/onairvr/onairvr-server-for-ue4/wiki/images/fig1-1.png)
 
 
 
-3. Open your project and check if onAirVR Server for Unreal Engine 4 plugin is enabled.
+3. Open your project and ensure that onAirVR Server for Unreal Engine 4 plugin is enabled.
 
 
 
-![Figure 2.](/onairvr/onairvr-server-for-ue4/wiki/images/fig2.png)
+![Figure 2.](https://github.com/onairvr/onairvr-server-for-ue4/wiki/images/fig2.png)
 
 
 
-4. Ensure VR instanced stereo option in Project Settings is unchecked. You might need to restart the editor if you've just turned it off.
-5. Play VR Preview in editor.
+4. Play VR Preview in editor.
 
 
 
-![Figure 3.](/onairvr/onairvr-server-for-ue4/wiki/images/fig3.png)
+![Figure 3.](https://github.com/onairvr/onairvr-server-for-ue4/wiki/images/fig3.png)
 
 
 
@@ -38,7 +37,7 @@
 
 
 
-![Figure 4.](/onairvr/onairvr-server-for-ue4/wiki/images/fig4.png)
+![Figure 4.](https://github.com/onairvr/onairvr-server-for-ue4/wiki/images/fig4.png)
 
 
 

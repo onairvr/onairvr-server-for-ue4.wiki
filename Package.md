@@ -2,7 +2,7 @@ onAirVR Server for Unreal Engine 4 supports only 64bit architecture. So you must
 
 
 
-![Figure 15.](/onairvr/onairvr-server-for-ue4/wiki/images/fig15.png)
+![Figure 15.](https://github.com/onairvr/onairvr-server-for-ue4/wiki/images/fig15.png)
 
 
 
@@ -15,5 +15,5 @@ Finally, an onAirVR server license file must be in the directory the executable 
 
 
 
-![Figure 16.](/onairvr/onairvr-server-for-ue4/wiki/images/fig16.png)
+![Figure 16.](https://github.com/onairvr/onairvr-server-for-ue4/wiki/images/fig16.png)
 

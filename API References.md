@@ -49,15 +49,6 @@ void ResetOrientationAndPosition(int32 PlayerControllerID)
 * Parameters
   * PlayerControllerID : the controller ID of a player
 
-<a name="uairvrserverfunctionlibrary-adjustbitrate"></a>
-```c++
-void AdjustBitrate(int32 PlayerControllerID, int32 BitrateInKbps)
-```
-* Adjusts encoding bit rate of video frames to send to the client of a player.
-* Parameters
-  * *PlayerControllerID* : the controller ID of a player
-  * *BitrateInKbps* : video encoding bitrate in “kbps” (1 kbps = 1000 bps)
-
 <a name="uairvrserverfunctionlibrary-disconnect"></a>
 ```c++
 void Disconnect(int32 PlayerControllerID)
@@ -107,28 +98,6 @@ void SendAudioFrameToAllPlayers(const float* Data, int SampleCount, int Channels
   * *Channels* : the number of channels. the first two channels are considered as left and right channels
   * *TimeStamp* : the timestamp of audio data (in seconds)
 
-<a name="uairvrserverfunctionlibrary-setcamerarigtrackingmodel"></a>
-```c++
-void SetCameraRigTrackingModel(int32 PlayerControllerID, FAirVRTrackingModelType TrackingModelType)
-```
-* Set the camera rig tracking model of a player. (See [“Programming Guide - Camera Rig Tracking Models”](/onairvr/onairvr-server-for-ue4/wiki/Programming-Guide#camera-rig-tracking-models) for detail.)
-* Parameters
-  * *PlayerControllerID* : the controller ID of a player
-  * *TrackingModelType* : a tracking model
-* **FAirVRTrackingModelType**
-  * Head
-  * InterpupillaryDistanceOnly
-  * ExternalTracker
-
-<a name="uairvrserverfunctionlibrary-updatecamerarigexternaltrackerlocationandrotation"></a>
-```c++
-void UpdateCameraRigExternalTrackerLocationAndRotation(int32 PlayerControllerID, FVector Location, FRotator Rotation)
-```
-* Call this for every frame to update the location and rotation of a tracker if the camera rig tracking model of a player is ExternalTracker. (See [“Programming Guide - Camera Rig Tracking Models”](/onairvr/onairvr-server-for-ue4/wiki/Programming-Guide#camera-rig-tracking-models) for detail.)
-* Parameters
-  * *PlayerControllerID* : the controller ID of a player
-  * *Location / Rotation* : the location and rotation of the tracker which tracks the center position of eyes
-
 ----
 
 
@@ -169,20 +138,23 @@ float IPD
 ```
 * The distance between the left and right eyes.
 
-<a name="uairvrclientconfig-eyecenterposition"></a>
-```c++
-FVector EyeCenterPosition
-```
-* The offset from the root of the camera rig to the center of the two eye cameras.
-
 <a name="uairvrclientconfig-userid"></a>
-```c+
+```c++
 FString UserID
 ```
 * User ID which is specified in onAirVR App. Read [“Best Practices”](/onairvr/onairvr-server-for-ue4/wiki/Best-Practices) for detail.
 
 ----
 
+### <a name="uairvrmotioncontrollercomponent">UAirVRMotionControllerComponent</a>
+##### inherits *UMotionControllerComponent*
+Tracks the pose of a hand controller of the client.
+```c++
+bool bRenderOnClient
+```
+* The client overlays the visual representation of the controller. (See [Controller Overlay](https://github.com/onairvr/onairvr-client-for-oculus-mobile/wiki/Programming-Guide#controller-overlay) of [onAirVR Client for Oculus Mobile](https://github.com/onairvr/onairvr-client-for-oculus-mobile))
+
+---
 
 ### <a name="fsubmixeffectsubmixairvrserveraudiosendsettings">FSubmixEffectSubmixAirVRServerAudioSendSettings</a>
 Contains the setting values of **SubmixEffectSubmixAudioServerAudioSend** submix effect. Please read [“Programming Guide - Audio”](/onairvr/onairvr-server-for-ue4/wiki/Programming-Guide#audio) for detail.
